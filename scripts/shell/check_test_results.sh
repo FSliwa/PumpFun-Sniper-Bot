@@ -1,0 +1,21 @@
+#!/bin/bash
+echo "🧪 TEST MODE STATUS"
+echo "==================="
+echo ""
+echo "📊 Konfiguracja:"
+grep "BET_SIZE_SOL\|MAX_DAILY_SPEND" .env
+echo ""
+echo "💰 Current Balance:"
+grep "Balance fetched" <(journalctl -u pump-sniper --since "5 minutes ago" --no-pager) | tail -1
+echo ""
+echo "🎯 Próby kupna (ostatnie 10min):"
+journalctl -u pump-sniper --since "10 minutes ago" --no-pager | grep -c "BUY SIGNAL" || echo "0"
+echo ""
+echo "❌ Odrzucone (zbyt świeże):"
+journalctl -u pump-sniper --since "10 minutes ago" --no-pager | grep -c "Token too fresh" || echo "0"
+echo ""
+echo "📈 Trades w bazie (ostatnia godzina):"
+sqlite3 data/trades.db "SELECT COUNT(*) FROM trades WHERE opened_at > datetime(\"now\", \"-1 hour\")" 2>/dev/null || echo "0"
+echo ""
+echo "🕒 Czas działania:"
+systemctl status pump-sniper --no-pager | grep "Active:"

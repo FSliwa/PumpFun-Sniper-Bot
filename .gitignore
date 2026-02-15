@@ -1,0 +1,35 @@
+# Build
+/target/
+*.db
+
+# Environment
+config/.env
+config/backups/
+src/.env
+.env
+
+# Data
+data/logs/
+data/*.db
+data/
+
+# Archives
+archive/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+._*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Rust
+Cargo.lock

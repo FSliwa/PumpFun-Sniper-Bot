@@ -1,0 +1,19 @@
+# ML Predictor Service Dependencies
+# ==================================
+
+# FastAPI framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+
+# Data validation
+pydantic==2.5.3
+
+# ML/Data processing
+numpy>=1.24.0
+scikit-learn>=1.3.0
+
+# Optional: XGBoost (if training model)
+# xgboost>=2.0.0
+
+# HTTP client (for testing)
+httpx>=0.25.0

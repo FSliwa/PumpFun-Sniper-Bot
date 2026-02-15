@@ -1,0 +1,41 @@
+{
+  "feature_columns": [
+    "initial_liquidity_sol",
+    "velocity_sol_per_min",
+    "max_pumped_sol",
+    "holder_count_initial",
+    "holder_count_peak",
+    "social_mentions",
+    "dev_sell_percent",
+    "rug_score_api",
+    "pump_ratio",
+    "holder_growth",
+    "pnl_percent"
+  ],
+  "results": {
+    "RandomForest": {
+      "cv_mean": 1.0,
+      "cv_std": 0.0,
+      "accuracy": 1.0,
+      "f1_weighted": 1.0
+    },
+    "GradientBoosting": {
+      "cv_mean": 0.9999642679063083,
+      "cv_std": 7.146418738330774e-05,
+      "accuracy": 1.0,
+      "f1_weighted": 1.0
+    },
+    "NeuralNetwork": {
+      "cv_mean": 0.9992129388062965,
+      "cv_std": 0.0003324641301974889,
+      "accuracy": 0.9995714285714286,
+      "f1_weighted": 0.9995725828433065
+    }
+  },
+  "trained_at": "2026-01-31T18:27:44.230371",
+  "version": "3.0-production",
+  "data_sources": [
+    "huggingface_real",
+    "synthetic"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "feature_columns": [
+    "initial_liquidity_sol",
+    "velocity_sol_per_min",
+    "max_pumped_sol",
+    "holder_count_initial",
+    "holder_count_peak",
+    "social_mentions",
+    "dev_sell_percent",
+    "rug_score_api",
+    "pump_ratio",
+    "holder_growth",
+    "pnl_percent"
+  ],
+  "metrics": {
+    "accuracy": 0.9999528813080149,
+    "f1_weighted": 0.9999294800784384,
+    "cv_mean": 0.9999576884773118,
+    "cv_std": 3.45472136176997e-05,
+    "roc_auc_ovr": 1.0
+  },
+  "cv_scores": [
+    0.9999294822296821,
+    0.9999294800784384,
+    0.9999294800784384,
+    1.0,
+    1.0
+  ],
+  "model_type": "random_forest",
+  "feature_importance": {
+    "initial_liquidity_sol": 0.09325590846054459,
+    "velocity_sol_per_min": 0.029300302268924733,
+    "max_pumped_sol": 0.02091919412275073,
+    "holder_count_initial": 0.0008676295702398554,
+    "holder_count_peak": 0.0032347390252182627,
+    "social_mentions": 0.04321405068128206,
+    "dev_sell_percent": 0.0017997789367215425,
+    "rug_score_api": 0.5477136450865406,
+    "pump_ratio": 0.0727799567496397,
+    "holder_growth": 0.001323234372936849,
+    "pnl_percent": 0.18559156072520114
+  },
+  "trained_at": "2026-01-31T18:24:34.479690",
+  "version": "2.0"
+}
